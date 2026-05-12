@@ -33,3 +33,11 @@ Entradas y salidas evaluadas:
   - Signup usuario existente: errorMessage (This user already exist.)
   - Login correcto: Auth_token
   - Login incorrecto: errorMessage
+
+Evidencias:
+
+- Video principal de APIs: entregables/apis/evidencias/api_demoblaze.cy.js.mp4
+
+Repositorio GitHub (usuario):
+
+- URL esperada: https://github.com/Gabriel2146/Prueba_DEVSU

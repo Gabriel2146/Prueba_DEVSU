@@ -60,11 +60,23 @@ Cypress genera evidencias automaticamente al ejecutar en modo headless:
 - Videos: `cypress/videos/`
 - Screenshots en fallos: `cypress/screenshots/`
 
+Para entrega, se incluyen copias en:
+
+- `entregables/e2e/evidencias/e2e_demoblaze.cy.js.mp4`
+- `entregables/apis/evidencias/api_demoblaze.cy.js.mp4`
+
 ## Publicacion en GitHub
 
-1. Crear repositorio publico en GitHub.
-2. Subir este contenido.
-3. Compartir una sola URL del repositorio con ambos ejercicios.
+1. Crear repositorio publico en GitHub (sugerido: `Prueba_DEVSU`).
+2. Configurar remoto y publicar:
+
+```bash
+git remote add origin https://github.com/Gabriel2146/Prueba_DEVSU.git
+git push -u origin master
+```
+
+3. Compartir una sola URL del repositorio con ambos ejercicios:
+	`https://github.com/Gabriel2146/Prueba_DEVSU`
 
 ## Entrega comprimida
 

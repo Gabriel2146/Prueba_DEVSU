@@ -26,5 +26,9 @@ Flujo automatizado:
 
 Evidencias:
 
-- Videos: cypress/videos/
-- Screenshots (si falla): cypress/screenshots/
+- Video principal de E2E: entregables/e2e/evidencias/e2e_demoblaze.cy.js.mp4
+- Screenshots (si falla): entregables/e2e/evidencias/
+
+Repositorio GitHub (usuario):
+
+- URL esperada: https://github.com/Gabriel2146/Prueba_DEVSU
