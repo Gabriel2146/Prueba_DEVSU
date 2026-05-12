@@ -1,0 +1,9 @@
+CONCLUSIONES - APIS
+
+1) Se cubrieron los 4 escenarios solicitados para signup/login de Demoblaze.
+2) Se validaron entradas (username, password) y salidas esperadas en cada caso.
+3) Para usuario nuevo en signup se obtuvo respuesta vacia con estado HTTP 200.
+4) Para usuario existente en signup se obtuvo errorMessage de existencia previa.
+5) Para login correcto se obtuvo Auth_token en la respuesta.
+6) Para login incorrecto se obtuvo errorMessage indicando credenciales invalidas.
+7) Las pruebas usan failOnStatusCode=false para inspeccionar respuestas funcionales de negocio, aun cuando la API responde HTTP 200 en escenarios negativos.

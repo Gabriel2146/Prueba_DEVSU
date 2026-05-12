@@ -1,0 +1,8 @@
+CONCLUSIONES - AUTOMATIZACION E2E
+
+1) Se automatizo exitosamente el flujo E2E solicitado de compra en Demoblaze.
+2) Se valido el agregado de dos productos y su visualizacion en carrito.
+3) Se completo el formulario de compra y se verifico el mensaje final de compra exitosa.
+4) La prueba contempla manejo de alerta de producto agregado.
+5) Cypress permite dejar evidencia automatica mediante videos y screenshots en caso de falla.
+6) Riesgo observado: Demoblaze puede presentar intermitencia de carga, por lo que se configuraron esperas por visibilidad de elementos antes de interactuar.
