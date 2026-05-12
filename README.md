@@ -78,12 +78,3 @@ git push -u origin master
 3. Compartir una sola URL del repositorio con ambos ejercicios:
 	`https://github.com/Gabriel2146/Prueba_DEVSU`
 
-## Entrega comprimida
-
-Generar un archivo `.zip` o `.rar` con todo el proyecto, incluyendo scripts y reportes generados.
-
-Ejemplo PowerShell para zip:
-
-```powershell
-Compress-Archive -Path * -DestinationPath ..\Prueba_DEVSU_Entrega.zip -Force
-```
